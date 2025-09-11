@@ -1,0 +1,204 @@
+.aol90s-modal-overlay {
+  position: fixed;
+  z-index: 40;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(117,118,155,0.13);
+  animation: aol90s-modal-in 0.17s cubic-bezier(0.55,1.5,0.65,1.01);
+}
+
+.aol90s-modal {
+  background: #eaf5ff;
+  border: 3px solid #224386;
+  box-shadow: 0 10px 30px 2px #41598aab, 2.5px 2.5px 0 #566ca5;
+  border-radius: 10px 10px 8px 8px;
+  max-width: 340px;
+  width: 90vw;
+}
+
+.aol90s-modal-titlebar {
+  border-radius: 8px 8px 0 0;
+  font-size: 15.5px;
+  line-height: 1.22;
+  letter-spacing: 0.5px;
+}
+
+.aol90s-modal-body {
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  padding: 16px 18px 24px 18px;
+  text-align: left;
+  color: #1b2a4d;
+  font-size: 1em;
+}
+.aol90s-mailmsg-from,
+.aol90s-mailmsg-subject {
+  margin: 0 0 4px 0;
+  font-size: 0.97em;
+}
+.aol90s-mailmsg-hr {
+  height: 1px;
+  background: linear-gradient(to right, #4462ba 20%, #d7e3f9 60%);
+  border: none;
+  margin: 9px 0 15px 0;
+}
+.aol90s-mailmsg-content {
+  margin-bottom: 22px;
+}
+.aol90s-modal-okbtn {
+  display: block;
+  margin: 0 auto 0 auto;
+  min-width: 85px;
+  padding: 7px 30px;
+}
+
+@keyframes aol90s-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.90);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1.0);
+  }
+}
+
+.aol90s-root {
+  position: fixed;
+  inset: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+  background:
+    linear-gradient(#b9cdf3 0 200px, #3b5898 100%),
+    repeating-linear-gradient(-45deg, #fff 0 2px, #c3d6f6 3px 8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.aol90s-window {
+  background: #e3edfc;
+  border: 3px solid #224386;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.32), 3px 3px 0 #566ca5;
+  border-radius: 8px 8px 6px 6px;
+  width: 370px;
+  max-width: 96vw;
+  min-width: 220px;
+  margin: 0 0 16px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.aol90s-titlebar {
+  width: 100%;
+  background: linear-gradient(#454ebf 60%, #7896de);
+  padding: 8px 0 8px 0;
+  border-bottom: 2px solid #23448b;
+  color: #fff;
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+  letter-spacing: 1px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.aol90s-title {
+  width: 100%;
+  text-align: center;
+  text-shadow: 2px 2px 0 #203168, 0 2px 8px #fff9;
+  letter-spacing: 2.5px;
+}
+
+.aol90s-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 24px 32px 24px;
+}
+.aol90s-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.aol90s-headline {
+  color: #21306b;
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  font-size: 2.1em;
+  margin: 10px 0 16px 0;
+  text-align: center;
+  letter-spacing: 0.04em;
+  text-shadow: 2px 2px 0 #fff, 3px 3px 0 #9bb5e6;
+}
+.aol90s-envelope {
+  margin-bottom: 18px;
+}
+.aol90s-envelope-emoji {
+  font-size: 44px;
+  display: block;
+  text-shadow: 1px 2px 1px #6498de;
+}
+.aol90s-msg {
+  color: #19305c;
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  font-size: 1.08em;
+  margin-bottom: 28px;
+  padding: 0 0.5em;
+}
+.aol90s-btn {
+  background: linear-gradient(180deg, #fff 60%, #bdcfe7 100%);
+  color: #203168;
+  border: 2.5px outset #839dd2;
+  border-radius: 4px;
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  font-size: 1.12em;
+  padding: 10px 26px;
+  cursor: pointer;
+  box-shadow: 1.5px 2.5px 0 #bccbdf;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  transition: color 0.13s, border 0.15s;
+}
+.aol90s-btn:active {
+  color: #213547;
+  border-style: inset;
+}
+.aol90s-footer {
+  font-family: 'MS Sans Serif', Arial, Helvetica, sans-serif;
+  color: #1d2d58;
+  margin-top: 10px;
+  font-size: 0.96em;
+  text-shadow: 1px 1px 0 #fff;
+}
+
+@media (max-width: 500px) {
+  .aol90s-window {
+    width: 98vw;
+    min-width: 0;
+    max-width: 99vw;
+    padding: 0 2vw;
+  }
+  .aol90s-modal {
+    max-width: 98vw;
+    border-width: 2px;
+  }
+  .aol90s-modal-body {
+    padding-left: 3vw;
+    padding-right: 3vw;
+  }
+}
